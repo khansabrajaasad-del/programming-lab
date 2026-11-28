@@ -1,4 +1,4 @@
 # programming-lab
-name:Asad Bilal
+Name:Asad Bilal
 Roll#04
 Class:BS Software Engineering Technology
